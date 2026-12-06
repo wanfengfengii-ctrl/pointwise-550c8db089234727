@@ -1,0 +1,12 @@
+{
+  "session": {"session_id":"print-class","topic":"午后光线"},
+  "photos": [
+    {"photo_id":"A","revision_id":"1","credit":"林桑","available":true,"artwork":{"width":2,"height":1,"pixels":[[18,42]]}},
+    {"photo_id":"A","revision_id":"2","credit":"林桑补交","available":true,"artwork":{"width":2,"height":1,"pixels":[[18,42]]}},
+    {"photo_id":"B","revision_id":"1","credit":"许岸","available":true,"artwork":{"width":2,"height":1,"pixels":[[33,144]]}}
+  ],
+  "issue": {"request_id":"issue-print","correctable":true,"left":{"photo_id":"A","revision_id":"1"},"right":{"photo_id":"B","revision_id":"1"}},
+  "correction": {"request_id":"reprint-left","slot":"left","revision_id":"2"},
+  "old_scores": {"甲":{"composition":4,"light":0},"乙":{"composition":2,"light":2}},
+  "mixed_scores": {"甲":{"composition":1,"light":0},"乙":{"composition":2,"light":2}}
+}
